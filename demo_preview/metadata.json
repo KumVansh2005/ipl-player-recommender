@@ -1,0 +1,11 @@
+{
+  "mode": "SYNTHETIC DEMO",
+  "first_season": 2018,
+  "last_season": 2025,
+  "counts": {
+    "players": 44,
+    "matches": 96,
+    "deliveries": 22954,
+    "dismissals": 857
+  }
+}
